@@ -1,10 +1,5 @@
 ***READ ME***
 
-   ___   _   _     _             _    
-  / __| (_) | |_  | |_    _  _  | |__ 
- | (_ | | | |  _| | ' \  | || | | '_ \
-  \___| |_|  \__| |_||_|  \_,_| |_.__/
-                                      
 
 
 
@@ -16,23 +11,13 @@ System.Text.Encoding.CodePages
 https://www.nuget.org/packages/System.Text.Encoding.CodePages/6.0.0?_src=template
 
 
-  __  __          _            ___                     
- |  \/  |  __ _  (_)  _ _     | _ \  __ _   __ _   ___ 
- | |\/| | / _` | | | | ' \    |  _/ / _` | / _` | / -_)
- |_|  |_| \__,_| |_| |_||_|   |_|   \__,_| \__, | \___|
-                                           |___/       
-
+# Main Page
+                                         
 
 User use: Click on Replace Books to navigate to the Dewey Decimal Ordering Call numbers game
 	Click on Identifying Areas to navigate to the Dewey decimal Quiz game 
 
-
-
-  ___                _                       ___               _        
- | _ \  ___   _ __  | |  __ _   __   ___    | _ )  ___   ___  | |__  ___
- |   / / -_) | '_ \ | | / _` | / _| / -_)   | _ \ / _ \ / _ \ | / / (_-<
- |_|_\ \___| | .__/ |_| \__,_| \__| \___|   |___/ \___/ \___/ |_\_\ /__/
-             |_|                                                        
+Replace Books                                             
 
 User use:
 The timer starts as the User enters, the user must then organise the books on the bookshelf 
@@ -55,11 +40,8 @@ ReplaceBooks.cs File
 
 This file contains all methods that control form
 
-  ___      _                _     _    __          _                     _                           
- |_ _|  __| |  ___   _ _   | |_  (_)  / _|  _  _  (_)  _ _    __ _      /_\    _ _   ___   __ _   ___
-  | |  / _` | / -_) | ' \  |  _| | | |  _| | || | | | | ' \  / _` |    / _ \  | '_| / -_) / _` | (_-<
- |___| \__,_| \___| |_||_|  \__| |_| |_|    \_, | |_| |_||_| \__, |   /_/ \_\ |_|   \___| \__,_| /__/
-                                            |__/             |___/                                   
+# Identifying Areas
+
 User Use: 
 The User Must add the correct bottom blocks to the top blocks. 
 If the user wants more questions they should select Continue for more questions
